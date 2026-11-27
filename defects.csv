@@ -1,0 +1,3 @@
+﻿defect_id,version,test_ids,summary,severity,priority
+D-01,2,"T03;T04","Дубликат кода проходит при различии регистра или пробелах",High S1,P1
+D-02,2,T05,"Устаревшая команда меняет статус и версию при ответе ok=false",Critical S0,P0

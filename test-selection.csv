@@ -1,0 +1,10 @@
+﻿test_id,risk_id,cost,selected,version_2_status,version_1_status,reason
+T01,K1,3,no,NOT RUN,NOT RUN,"Граница 0; пропущено из-за бюджета"
+T02,K1,3,no,NOT RUN,NOT RUN,"Граница 101; пропущено из-за бюджета"
+T03,K1,4,yes,FAIL,PASS,"Дубль при различии регистра"
+T04,K1,4,yes,FAIL,PASS,"Дубль при пробелах по краям"
+T05,K2,5,yes,FAIL,PASS,"Защита от устаревшей версии"
+T06,K2,4,no,NOT RUN,NOT RUN,"Отмена удаления; пропущено из-за бюджета"
+T07,K2,3,no,NOT RUN,NOT RUN,"Штатное закрытие; пропущено из-за бюджета"
+T08,K3,4,no,NOT RUN,NOT RUN,"Счётчик фильтра; остаточный риск"
+T09,K3,5,yes,PASS,FAIL,"Порядок CSV после сортировки"

@@ -1,0 +1,201 @@
+[
+  {
+    "run": "R1",
+    "version": 2,
+    "fixtureAvailable": true,
+    "selected": [
+      "T03",
+      "T04",
+      "T05",
+      "T09"
+    ],
+    "cost": 18,
+    "passed": 1,
+    "failed": 3,
+    "blocked": 0,
+    "notRun": 5,
+    "totalCatalog": 9,
+    "results": [
+      {
+        "id": "T03",
+        "status": "FAIL",
+        "expected": {
+          "ok": false,
+          "rows": 1
+        },
+        "actual": {
+          "ok": true,
+          "rows": 2
+        }
+      },
+      {
+        "id": "T04",
+        "status": "FAIL",
+        "expected": {
+          "ok": false,
+          "rows": 1
+        },
+        "actual": {
+          "ok": true,
+          "rows": 2
+        }
+      },
+      {
+        "id": "T05",
+        "status": "FAIL",
+        "expected": {
+          "ok": false,
+          "status": "Открыта",
+          "version": 2
+        },
+        "actual": {
+          "ok": false,
+          "status": "Закрыта",
+          "version": 3
+        }
+      },
+      {
+        "id": "T09",
+        "status": "PASS",
+        "expected": {
+          "csv": "code,status\nB1,Закрыта\nA1,Открыта"
+        },
+        "actual": {
+          "csv": "code,status\nB1,Закрыта\nA1,Открыта"
+        }
+      }
+    ]
+  },
+  {
+    "run": "R2",
+    "version": 1,
+    "fixtureAvailable": true,
+    "selected": [
+      "T03",
+      "T04",
+      "T05",
+      "T09"
+    ],
+    "cost": 18,
+    "passed": 3,
+    "failed": 1,
+    "blocked": 0,
+    "notRun": 5,
+    "totalCatalog": 9,
+    "results": [
+      {
+        "id": "T03",
+        "status": "PASS",
+        "expected": {
+          "ok": false,
+          "rows": 1
+        },
+        "actual": {
+          "ok": false,
+          "rows": 1
+        }
+      },
+      {
+        "id": "T04",
+        "status": "PASS",
+        "expected": {
+          "ok": false,
+          "rows": 1
+        },
+        "actual": {
+          "ok": false,
+          "rows": 1
+        }
+      },
+      {
+        "id": "T05",
+        "status": "PASS",
+        "expected": {
+          "ok": false,
+          "status": "Открыта",
+          "version": 2
+        },
+        "actual": {
+          "ok": false,
+          "status": "Открыта",
+          "version": 2
+        }
+      },
+      {
+        "id": "T09",
+        "status": "FAIL",
+        "expected": {
+          "csv": "code,status\nB1,Закрыта\nA1,Открыта"
+        },
+        "actual": {
+          "csv": "code,status\nA1,Открыта\nB1,Закрыта"
+        }
+      }
+    ]
+  },
+  {
+    "run": "R3",
+    "version": 2,
+    "fixtureAvailable": false,
+    "selected": [
+      "T03",
+      "T04",
+      "T05",
+      "T09"
+    ],
+    "cost": 18,
+    "passed": 0,
+    "failed": 3,
+    "blocked": 1,
+    "notRun": 5,
+    "totalCatalog": 9,
+    "results": [
+      {
+        "id": "T03",
+        "status": "FAIL",
+        "expected": {
+          "ok": false,
+          "rows": 1
+        },
+        "actual": {
+          "ok": true,
+          "rows": 2
+        }
+      },
+      {
+        "id": "T04",
+        "status": "FAIL",
+        "expected": {
+          "ok": false,
+          "rows": 1
+        },
+        "actual": {
+          "ok": true,
+          "rows": 2
+        }
+      },
+      {
+        "id": "T05",
+        "status": "FAIL",
+        "expected": {
+          "ok": false,
+          "status": "Открыта",
+          "version": 2
+        },
+        "actual": {
+          "ok": false,
+          "status": "Закрыта",
+          "version": 3
+        }
+      },
+      {
+        "id": "T09",
+        "status": "BLOCKED",
+        "expected": {
+          "csv": "code,status\nB1,Закрыта\nA1,Открыта"
+        },
+        "actual": null
+      }
+    ]
+  }
+]
